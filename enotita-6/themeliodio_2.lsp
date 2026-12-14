@@ -9,7 +9,7 @@
           (setq dy (- (cadr p2) (cadr p1)))
           (setq dist (distance p1 p2))
 
-          ;; angle επιστρέφει ακτίνια από την Ανατολή, αντίθετα με τη φορά των δείκτών.
+          ;; angle επιστρέφει ακτίνια από την Ανατολή, αντίθετα με τη φορά των δείκτων.
           (setq ang_acad (angle p1 p2))
           (setq ang_grad (* ang_acad (/ 200.0 pi)))
 
